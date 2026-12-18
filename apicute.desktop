@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=apicute
+GenericName=API Client
+Comment=Native API client for HTTP requests
+Exec=apicute
+Icon=applications-internet
+Terminal=false
+Categories=Development;Network;
+Keywords=api;http;rest;request;

@@ -1,0 +1,8 @@
+build/
+build-*/
+.qtcreator/
+CMakeLists.txt.user*
+*.user
+_CPack_Packages/
+*.rpm
+Screenshot_*.png
